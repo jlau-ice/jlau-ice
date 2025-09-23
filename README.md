@@ -2,22 +2,23 @@
 
 ## 📊 GitHub Stats & Activity
 
-<div style="width: 100%; text-align: center">
-  <div style="display: inline-block; width: 33%;">
-    <img src="https://github-readme-stats.vercel.app/api?username=jlau-ice&show_icons=true&theme=tokyonight" alt="GitHub Stats" style="width: 100%; height: 100%;"/>
-  </div>
-  <div style="display: inline-block; width: 33%;">
-    <img src="https://git-hub-streak-stats.vercel.app?user=jlau-ice&theme=tokyonight" alt="GitHub Streak" style="width: 100%; height: 100%;"/>
-  </div>
-  <div style="display: inline-block; width: 33%;">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jlau-ice&layout=compact&theme=tokyonight" alt="Top Languages" style="width: 100%; height: 100%;"/>
-  </div>
-</div>
+<table style="width: 100%; border: 0;">
+  <tr>
+    <td style="width: 33%; vertical-align: bottom;">
+      <img src="https://github-readme-stats.vercel.app/api?username=jlau-ice&show_icons=true&theme=tokyonight" alt="GitHub Stats" style="width: 100%; height: auto;"/>
+    </td>
+    <td style="width: 33%; vertical-align: bottom;">
+      <img src="https://git-hub-streak-stats.vercel.app?user=jlau-ice&theme=tokyonight" alt="GitHub Streak" style="width: 100%; height: auto;"/>
+    </td>
+    <td style="width: 33%; vertical-align: bottom;">
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jlau-ice&layout=compact&theme=tokyonight" alt="Top Languages" style="width: 100%; height: auto;"/>
+    </td>
+  </tr>
+</table>
 
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=jlau-ice&theme=tokyo-night" alt="Activity Graph" style="width: 100%; height: auto;"/>
 </div>
-
 
 ### 🎨 Frontend
 

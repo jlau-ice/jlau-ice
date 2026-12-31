@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="222" height="13" viewBox="0 0 222 13">
+<style>text {fill:#91caff}
+#cursor{fill:#71e6c8}
+.key {opacity:0}
+@media (prefers-color-scheme:light){text{fill:#0550ae}#cursor{fill:#168578}}
+@keyframes pulse {0%,6%,44%,51%,73%,83%,93% {opacity:1}
+4%,39%,49%,68%,78%,88%,98% {opacity:0}}
+@keyframes k0{0%,100%{opacity:0}6.6%{opacity:1}64.4%{opacity:0}}
+@keyframes k1{0%,100%{opacity:0}7.9%{opacity:1}63.9%{opacity:0}}
+@keyframes k3{0%,100%{opacity:0}10.4%{opacity:1}62.9%{opacity:0}}
+@keyframes k4{0%,100%{opacity:0}11.4%{opacity:1}62.4%{opacity:0}}
+@keyframes k5{0%,100%{opacity:0}12.5%{opacity:1}61.9%{opacity:0}}
+@keyframes k6{0%,100%{opacity:0}13.4%{opacity:1}61.4%{opacity:0}}
+@keyframes k7{0%,100%{opacity:0}14.2%{opacity:1}60.9%{opacity:0}}
+@keyframes k8{0%,100%{opacity:0}15.2%{opacity:1}60.4%{opacity:0}}
+@keyframes k9{0%,100%{opacity:0}16.1%{opacity:1}59.9%{opacity:0}}
+@keyframes k10{0%,100%{opacity:0}16.9%{opacity:1}59.4%{opacity:0}}
+@keyframes k11{0%,100%{opacity:0}17.6%{opacity:1}58.9%{opacity:0}}
+@keyframes k12{0%,100%{opacity:0}18.6%{opacity:1}58.4%{opacity:0}}
+@keyframes k13{0%,100%{opacity:0}19.5%{opacity:1}57.9%{opacity:0}}
+@keyframes k14{0%,100%{opacity:0}21.8%{opacity:1}57.4%{opacity:0}}
+@keyframes k15{0%,100%{opacity:0}22.8%{opacity:1}56.9%{opacity:0}}
+@keyframes k16{0%,100%{opacity:0}23.7%{opacity:1}56.4%{opacity:0}}
+@keyframes k17{0%,100%{opacity:0}24.6%{opacity:1}55.9%{opacity:0}}
+@keyframes k18{0%,100%{opacity:0}25.6%{opacity:1}55.4%{opacity:0}}
+@keyframes k19{0%,100%{opacity:0}27%{opacity:1}54.9%{opacity:0}}
+@keyframes k20{0%,100%{opacity:0}28%{opacity:1}54.4%{opacity:0}}
+@keyframes k21{0%,100%{opacity:0}28.7%{opacity:1}53.9%{opacity:0}}
+@keyframes k22{0%,100%{opacity:0}29.7%{opacity:1}53.4%{opacity:0}}
+@keyframes k23{0%,100%{opacity:0}30.9%{opacity:1}52.9%{opacity:0}}
+@keyframes k24{0%,100%{opacity:0}31.6%{opacity:1}52.4%{opacity:0}}
+@keyframes k25{0%,100%{opacity:0}32.2%{opacity:1}51.9%{opacity:0}}
+@keyframes k26{0%,100%{opacity:0}33.2%{opacity:1}51.4%{opacity:0}}
+@keyframes k27{0%,100%{opacity:0}34.1%{opacity:1}50.9%{opacity:0}}
+@keyframes k28{0%,100%{opacity:0}35.1%{opacity:1}50.4%{opacity:0}}
+@keyframes move {
+0%{transform:translateX(0px)}
+6.6%{transform:translateX(7.23px)}
+7.9%{transform:translateX(14.46px)}
+8.8%{transform:translateX(21.69px)}
+10.4%{transform:translateX(28.92px)}
+11.4%{transform:translateX(36.15px)}
+12.5%{transform:translateX(43.38px)}
+13.4%{transform:translateX(50.61px)}
+14.2%{transform:translateX(57.84px)}
+15.2%{transform:translateX(65.07px)}
+16.1%{transform:translateX(72.3px)}
+16.9%{transform:translateX(79.53px)}
+17.6%{transform:translateX(86.76px)}
+18.6%{transform:translateX(93.99px)}
+19.5%{transform:translateX(101.22px)}
+21.8%{transform:translateX(108.45px)}
+22.8%{transform:translateX(115.68px)}
+23.7%{transform:translateX(122.91px)}
+24.6%{transform:translateX(130.14px)}
+25.6%{transform:translateX(137.37px)}
+27%{transform:translateX(144.6px)}
+28%{transform:translateX(151.83px)}
+28.7%{transform:translateX(159.06px)}
+29.7%{transform:translateX(166.29px)}
+30.9%{transform:translateX(173.52px)}
+31.6%{transform:translateX(180.75px)}
+32.2%{transform:translateX(187.98px)}
+33.2%{transform:translateX(195.21px)}
+34.1%{transform:translateX(202.44px)}
+35.1%{transform:translateX(209.67px)}
+50.4%{transform:translateX(202.44px)}
+50.9%{transform:translateX(195.21px)}
+51.4%{transform:translateX(187.98px)}
+51.9%{transform:translateX(180.75px)}
+52.4%{transform:translateX(173.52px)}
+52.9%{transform:translateX(166.29px)}
+53.4%{transform:translateX(159.06px)}
+53.9%{transform:translateX(151.83px)}
+54.4%{transform:translateX(144.6px)}
+54.9%{transform:translateX(137.37px)}
+55.4%{transform:translateX(130.14px)}
+55.9%{transform:translateX(122.91px)}
+56.4%{transform:translateX(115.68px)}
+56.9%{transform:translateX(108.45px)}
+57.4%{transform:translateX(101.22px)}
+57.9%{transform:translateX(93.99px)}
+58.4%{transform:translateX(86.76px)}
+58.9%{transform:translateX(79.53px)}
+59.4%{transform:translateX(72.3px)}
+59.9%{transform:translateX(65.07px)}
+60.4%{transform:translateX(57.84px)}
+60.9%{transform:translateX(50.61px)}
+61.4%{transform:translateX(43.38px)}
+61.9%{transform:translateX(36.15px)}
+62.4%{transform:translateX(28.92px)}
+62.9%{transform:translateX(21.69px)}
+63.4%{transform:translateX(14.46px)}
+63.9%{transform:translateX(7.23px)}
+64.4%{transform:translateX(0px)}
+}
+@media (prefers-reduced-motion: no-preference) {
+ .key {animation-duration:10s;animation-iteration-count:infinite;animation-timing-function:step-end}
+ #cursor{animation:move 10s step-end infinite, pulse 10s step-end infinite}
+}
+@media (prefers-reduced-motion: reduce) {.key {animation:none !important}}</style>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12">
+<text class="key" x="0" y="11" style="animation-name:k0">c</text>
+<text class="key" x="7.23" y="11" style="animation-name:k1">d</text>
+<text class="key" x="21.69" y="11" style="animation-name:k3">~</text>
+<text class="key" x="28.92" y="11" style="animation-name:k4">/</text>
+<text class="key" x="36.15" y="11" style="animation-name:k5">p</text>
+<text class="key" x="43.38" y="11" style="animation-name:k6">r</text>
+<text class="key" x="50.61" y="11" style="animation-name:k7">o</text>
+<text class="key" x="57.84" y="11" style="animation-name:k8">j</text>
+<text class="key" x="65.07" y="11" style="animation-name:k9">e</text>
+<text class="key" x="72.3" y="11" style="animation-name:k10">c</text>
+<text class="key" x="79.53" y="11" style="animation-name:k11">t</text>
+<text class="key" x="86.76" y="11" style="animation-name:k12">s</text>
+<text class="key" x="93.99" y="11" style="animation-name:k13">/</text>
+<text class="key" x="101.22" y="11" style="animation-name:k14">o</text>
+<text class="key" x="108.45" y="11" style="animation-name:k15">p</text>
+<text class="key" x="115.68" y="11" style="animation-name:k16">e</text>
+<text class="key" x="122.91" y="11" style="animation-name:k17">n</text>
+<text class="key" x="130.14" y="11" style="animation-name:k18">-</text>
+<text class="key" x="137.37" y="11" style="animation-name:k19">t</text>
+<text class="key" x="144.6" y="11" style="animation-name:k20">r</text>
+<text class="key" x="151.83" y="11" style="animation-name:k21">a</text>
+<text class="key" x="159.06" y="11" style="animation-name:k22">n</text>
+<text class="key" x="166.29" y="11" style="animation-name:k23">s</text>
+<text class="key" x="173.52" y="11" style="animation-name:k24">c</text>
+<text class="key" x="180.75" y="11" style="animation-name:k25">r</text>
+<text class="key" x="187.98" y="11" style="animation-name:k26">i</text>
+<text class="key" x="195.21" y="11" style="animation-name:k27">b</text>
+<text class="key" x="202.44" y="11" style="animation-name:k28">e</text>
+</g>
+<rect id="cursor" x=".4" y="0" width="6.7" height="12" rx=".4"/>
+</svg>

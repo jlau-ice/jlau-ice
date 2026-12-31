@@ -1,8 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="222" height="13" viewBox="0 0 222 13">
-<style>text {fill:#91caff}
+<svg xmlns="http://www.w3.org/2000/svg" width="237" height="15" viewBox="0 0 237 15">
+<style>.sign{fill:#71e6c8}.cmd{fill:#83bfff}.arg{fill:#bfa9fc}
+@media (prefers-color-scheme:light){.sign{fill:#087663}.cmd{fill:#0550ae}.arg{fill:#8250bd}}
 #cursor{fill:#71e6c8}
 .key {opacity:0}
-@media (prefers-color-scheme:light){text{fill:#0550ae}#cursor{fill:#168578}}
+@media (prefers-color-scheme:light){#cursor{fill:#168578}}
 @keyframes pulse {0%,6%,44%,51%,73%,83%,93% {opacity:1}
 4%,39%,49%,68%,78%,88%,98% {opacity:0}}
 @keyframes k0{0%,100%{opacity:0}6.6%{opacity:1}64.4%{opacity:0}}
@@ -99,35 +100,38 @@
  #cursor{animation:move 10s step-end infinite, pulse 10s step-end infinite}
 }
 @media (prefers-reduced-motion: reduce) {.key {animation:none !important}}</style>
+<text class="sign" x="0" y="12" font-size="12.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace">$</text>
+<g transform="translate(15 1)">
 <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12">
-<text class="key" x="0" y="11" style="animation-name:k0">c</text>
-<text class="key" x="7.23" y="11" style="animation-name:k1">d</text>
-<text class="key" x="21.69" y="11" style="animation-name:k3">~</text>
-<text class="key" x="28.92" y="11" style="animation-name:k4">/</text>
-<text class="key" x="36.15" y="11" style="animation-name:k5">p</text>
-<text class="key" x="43.38" y="11" style="animation-name:k6">r</text>
-<text class="key" x="50.61" y="11" style="animation-name:k7">o</text>
-<text class="key" x="57.84" y="11" style="animation-name:k8">j</text>
-<text class="key" x="65.07" y="11" style="animation-name:k9">e</text>
-<text class="key" x="72.3" y="11" style="animation-name:k10">c</text>
-<text class="key" x="79.53" y="11" style="animation-name:k11">t</text>
-<text class="key" x="86.76" y="11" style="animation-name:k12">s</text>
-<text class="key" x="93.99" y="11" style="animation-name:k13">/</text>
-<text class="key" x="101.22" y="11" style="animation-name:k14">o</text>
-<text class="key" x="108.45" y="11" style="animation-name:k15">p</text>
-<text class="key" x="115.68" y="11" style="animation-name:k16">e</text>
-<text class="key" x="122.91" y="11" style="animation-name:k17">n</text>
-<text class="key" x="130.14" y="11" style="animation-name:k18">-</text>
-<text class="key" x="137.37" y="11" style="animation-name:k19">t</text>
-<text class="key" x="144.6" y="11" style="animation-name:k20">r</text>
-<text class="key" x="151.83" y="11" style="animation-name:k21">a</text>
-<text class="key" x="159.06" y="11" style="animation-name:k22">n</text>
-<text class="key" x="166.29" y="11" style="animation-name:k23">s</text>
-<text class="key" x="173.52" y="11" style="animation-name:k24">c</text>
-<text class="key" x="180.75" y="11" style="animation-name:k25">r</text>
-<text class="key" x="187.98" y="11" style="animation-name:k26">i</text>
-<text class="key" x="195.21" y="11" style="animation-name:k27">b</text>
-<text class="key" x="202.44" y="11" style="animation-name:k28">e</text>
+<text class="key cmd" x="0" y="11" style="animation-name:k0">c</text>
+<text class="key cmd" x="7.23" y="11" style="animation-name:k1">d</text>
+<text class="key arg" x="21.69" y="11" style="animation-name:k3">~</text>
+<text class="key arg" x="28.92" y="11" style="animation-name:k4">/</text>
+<text class="key arg" x="36.15" y="11" style="animation-name:k5">p</text>
+<text class="key arg" x="43.38" y="11" style="animation-name:k6">r</text>
+<text class="key arg" x="50.61" y="11" style="animation-name:k7">o</text>
+<text class="key arg" x="57.84" y="11" style="animation-name:k8">j</text>
+<text class="key arg" x="65.07" y="11" style="animation-name:k9">e</text>
+<text class="key arg" x="72.3" y="11" style="animation-name:k10">c</text>
+<text class="key arg" x="79.53" y="11" style="animation-name:k11">t</text>
+<text class="key arg" x="86.76" y="11" style="animation-name:k12">s</text>
+<text class="key arg" x="93.99" y="11" style="animation-name:k13">/</text>
+<text class="key arg" x="101.22" y="11" style="animation-name:k14">o</text>
+<text class="key arg" x="108.45" y="11" style="animation-name:k15">p</text>
+<text class="key arg" x="115.68" y="11" style="animation-name:k16">e</text>
+<text class="key arg" x="122.91" y="11" style="animation-name:k17">n</text>
+<text class="key arg" x="130.14" y="11" style="animation-name:k18">-</text>
+<text class="key arg" x="137.37" y="11" style="animation-name:k19">t</text>
+<text class="key arg" x="144.6" y="11" style="animation-name:k20">r</text>
+<text class="key arg" x="151.83" y="11" style="animation-name:k21">a</text>
+<text class="key arg" x="159.06" y="11" style="animation-name:k22">n</text>
+<text class="key arg" x="166.29" y="11" style="animation-name:k23">s</text>
+<text class="key arg" x="173.52" y="11" style="animation-name:k24">c</text>
+<text class="key arg" x="180.75" y="11" style="animation-name:k25">r</text>
+<text class="key arg" x="187.98" y="11" style="animation-name:k26">i</text>
+<text class="key arg" x="195.21" y="11" style="animation-name:k27">b</text>
+<text class="key arg" x="202.44" y="11" style="animation-name:k28">e</text>
 </g>
 <rect id="cursor" x=".4" y="0" width="6.7" height="12" rx=".4"/>
+</g>
 </svg>

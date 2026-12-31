@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="118" height="15" viewBox="0 0 118 15" role="img">
+<title>$ ls ~/projects</title>
+<style>.sign{fill:#71e6c8}.cmd{fill:#83bfff}.arg{fill:#bfa9fc}
+@media (prefers-color-scheme:light){.sign{fill:#087663}.cmd{fill:#0550ae}.arg{fill:#8250bd}}</style>
+<text y="12" font-size="12.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" xml:space="preserve"><tspan class="sign">$</tspan> <tspan class="cmd">ls</tspan> <tspan class="arg">~/projects</tspan></text>
+</svg>
